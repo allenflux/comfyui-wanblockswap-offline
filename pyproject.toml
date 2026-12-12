@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-wanblockswap-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-wanBlockswap with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-wanblockswap-offline"
+Upstream = "https://github.com/orssorbit/ComfyUI-wanBlockswap"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-wanBlockswap (Offline)"
+Icon = ""
